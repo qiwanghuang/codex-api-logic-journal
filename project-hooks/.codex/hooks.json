@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh \"$(git rev-parse --show-toplevel)/.codex/hooks/api-logic-journal-stop.sh\"",
+            "commandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"$root = git rev-parse --show-toplevel; & (Join-Path $root '.codex\\hooks\\api-logic-journal-stop.ps1')\"",
+            "timeout": 5,
+            "statusMessage": "Checking API logic journal"
+          }
+        ]
+      }
+    ]
+  }
+}

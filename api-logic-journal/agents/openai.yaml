@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Logic Journal"
+  short_description: "Maintain endpoint logic docs after code changes"
+  default_prompt: "Use $api-logic-journal to update endpoint logic documents after backend code changes."
